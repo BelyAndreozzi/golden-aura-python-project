@@ -1,24 +1,14 @@
 import json
+from order_review_fc import order_review
+from view_details_fc import view_details
+from order_products_fc import order_products
+from display_product_fc import display_product
 
 filename = 'items.json'
 
 with open(filename, "r") as json_file:
     products_data = json.load(json_file)
 
-
-
-def display_product():
-    print()
-    print(products_data[0])
-
-def order_products():
-    print("Mubarak working here")
-
-def view_details():
-    print("Masoma working here")
-
-def order_review():
-    print("Belen working here")
 
 loop = True
 #Menu 
