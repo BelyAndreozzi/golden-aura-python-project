@@ -23,7 +23,7 @@ def load_products(filename):
 def show_menu():
     print("\n -- Menu --")
     print("1. View products")
-    print("2. View product details")
+    # print("2. View product details") Moved it to display products
     print("3. Add product to order")
     print("4. Review order")
     print("5. Apply staff discount")
