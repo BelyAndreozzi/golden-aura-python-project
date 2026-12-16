@@ -1,6 +1,5 @@
 import json
 from order_review_fc import order_review
-from view_details_fc import view_details
 from order_products_fc import order_products
 from display_product_fc import view_products
 
@@ -45,23 +44,20 @@ def main():
             view_products(products)
 
         elif choice == "2":
-            view_details()
-
-        elif choice == "3":
             order = order_products(products, order)
 
-        elif choice == "4":
+        elif choice == "3":
             order_review(order, products)
 
-        elif choice == "5":
+        elif choice == "4":
             print("apply discount wip")
 
-        elif choice == "6" or choice.lower() == "exit":
+        elif choice == "5" or choice.lower() == "exit":
             print("\nThanks for visiting. Goodbye!")
             break
 
         else:
-            print("\nInvalid option, please enter a number from 1 to 6.")
+            print("\nInvalid option, please enter a number from 1 to 5.")
 
 
 print("\n==================== Golden Aura CLI ====================")

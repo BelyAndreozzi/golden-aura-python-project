@@ -19,7 +19,7 @@ def view_products(products):
 
         print("0. Back to main menu")
 
-        choice = input("\nSelect a product number: ").strip()
+        choice = input("\nSelect a product number to see more details: ").strip()
 
         if choice == "0":
             break
@@ -42,7 +42,3 @@ def view_products(products):
             print("\nPlease enter a valid number.")
 
 
-""" 
-if __name__ == "__main__":
-    main() """
-    

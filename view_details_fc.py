@@ -7,3 +7,7 @@ def view_details(details):
     print(f"Type: {details['type']}")
     print(f"Price: ${details['price']}")
     print(f"Description: {details['description']}")
+
+    print("\n")
+    print("=" * 66)
+    print("\n")
