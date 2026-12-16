@@ -41,10 +41,10 @@ def main():
         if choice == "1":
             view_products(products)
 
-        elif choice in ("2", "3", "4", "5", "6"):
+        elif choice in ("2", "3", "4", "5"):
             print("\nThis feature is coming soon.")
 
-        elif choice == "7":
+        elif choice == "6":
             print("\nThanks for visiting. Goodbye!")
             break
 
