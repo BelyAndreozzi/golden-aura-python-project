@@ -1,4 +1,4 @@
-
+from view_details_fc import view_details
 
 def view_products(products):
     """Display products and allow user to select one."""
@@ -32,8 +32,8 @@ def view_products(products):
 
                 selected_product = products[product_number - 1]
 
-                print(f"\n{selected_product['name']}")
-                print(f"Details: {selected_product.get('details', 'No details available.')}")
+                #Used the view_details function to connect the details to display the products
+                view_details(selected_product)
 
             else:
                 print("\nInvalid product number. Try again.")

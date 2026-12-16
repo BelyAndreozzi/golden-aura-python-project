@@ -23,7 +23,7 @@ def load_products(filename):
 def show_menu():
     print("\nWelcome to Golden Aura! Check out our products:")
     print("1. View products")
-    print("2. View product details")
+    # print("2. View product details") Moved it to display products
     print("3. Add product to order")
     print("4. Review order")
     print("5. Apply staff discount")
@@ -41,16 +41,19 @@ def main():
         if choice == "1":
             view_products(products)
 
-        elif choice in ("2", "3", "4", "5", "6"):
-            print("\nThis feature is coming soon.")
+        # elif choice == "2":
+        #     view_details(details)
 
-        elif choice == "7":
+        elif choice == "3":
+            order_products()
+
+        elif choice == "4":
+            order_review()
+
+        elif choice == "5":
+            print("apply discount wip")
+
+        elif choice == "6":
             print("\nThanks for visiting. Goodbye!")
             break
-
-        else:
-            print("\nInvalid option, please enter a number from 1 to 7.")
-
-
-
 main()
