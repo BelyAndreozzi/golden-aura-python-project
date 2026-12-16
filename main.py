@@ -21,7 +21,7 @@ def load_products(filename):
     return []
 
 def show_menu():
-    print("\nWelcome to Golden Aura! Check out our products:")
+    print("\n -- Menu --")
     print("1. View products")
     print("2. View product details")
     print("3. Add product to order")
@@ -32,25 +32,38 @@ def show_menu():
 
 def main():
     products = load_products(filename)
+    #dummy list
+    order = []
 
     while True:
         show_menu()
 
-        choice = input("\nChoose an option: ").strip()
+        print("\nType '6' or 'exit' if you want to leave us")
+        choice = input("Or type a number to check out our options: ").strip()
 
         if choice == "1":
             view_products(products)
 
-        elif choice in ("2", "3", "4", "5", "6"):
-            print("\nThis feature is coming soon.")
+        elif choice == "2":
+            view_details()
 
-        elif choice == "7":
+        elif choice == "3":
+            order = order_products(products, order)
+
+        elif choice == "4":
+            order_review(order, products)
+
+        elif choice == "5":
+            print("apply discount wip")
+
+        elif choice == "6" or choice.lower() == "exit":
             print("\nThanks for visiting. Goodbye!")
             break
 
         else:
-            print("\nInvalid option, please enter a number from 1 to 7.")
+            print("\nInvalid option, please enter a number from 1 to 6.")
 
 
-
+print("\n==================== Golden Aura CLI ====================")
+print("\nWelcome to Golden Aura!")
 main()

@@ -45,11 +45,9 @@ def order_products(products, order):
             selected_product = products[product_number - 1]
 
             # Add product to existing order
-            order.append({
-                "name": selected_product["name"],
-                "price": selected_product["price"],
-                "quantity": quantity
-            })
+            order.append([
+                selected_product["name"], quantity
+            ])
 
             print("\nProduct added successfully!")
             print(f"{quantity} x {selected_product['name']} added to your order.")
@@ -73,15 +71,3 @@ def order_products(products, order):
 
         except ValueError:
             print("Please enter a valid number.")
-
-
-# Run ordering function independently
-if __name__ == "__main__":
-    import json
-
-    with open("items.json", "r") as f:
-        products = json.load(f)
-
-    order = []
-
-    order_products(products, order)
