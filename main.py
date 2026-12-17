@@ -24,6 +24,13 @@ def load_products(filename):
 
     return []
 
+def load_members(filename):
+        try:
+            with open (filename, "r") as f:
+                return json.load(f)
+        except (FileNotFoundError, json.JSONDecodeError):
+            return[]
+
 def show_menu():
     print("\n -- Menu --")
     print("1. View products")
@@ -39,6 +46,7 @@ def show_menu():
 def main():
     products = load_products(filename)
     members = load_members(members_file)
+        
     #dummy list
     order = []
 
@@ -60,12 +68,15 @@ def main():
             else:
                 order_review(order, products)
 
-        elif choice == "3":
+        elif choice == "4":
             checkout()
 
         elif choice == "5" or choice.lower() == "exit":
             print("\nThanks for visiting. Goodbye!")
             break
+
+        elif choice == "7":
+            bluesky_member(members, members_file)
 
         else:
             print("\nInvalid option, please enter a number from 1 to 5.")
