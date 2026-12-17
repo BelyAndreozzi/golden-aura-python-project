@@ -59,8 +59,6 @@ def order_review(order, products):
             print(f"\nYour total remains €{total}. Thank you for shopping with us!")
         else:
             print("Incorrect input.")
-
-
     
     print("\n")
         
