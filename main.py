@@ -27,6 +27,9 @@ def show_main_menu():
     print("3. Review order")
     print("4. Exit")
     print("5. Employee menu")
+    print("5. Blue sky menu")
+    print("5. Sign up to blue sky")
+    
 
 
 def main_menu():
@@ -46,7 +49,10 @@ def main_menu():
             order = order_products(products, order)
 
         elif choice == "3":
-            order_review(order, products)
+            if not order:
+                print("\nAdd some products before reviewing!")
+            else:
+                order_review(order, products)
 
         elif choice == "4" or choice.lower() == "exit":
             print("\nThanks for visiting. Goodbye!")

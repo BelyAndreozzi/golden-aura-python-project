@@ -353,12 +353,3 @@ def update_stock(products):
         except ValueError:
 
             print("Please enter a valid product number.")
-
-
-# Test stock management independently
-if __name__ == "__main__":
-
-    with open(file_path, "r") as file:
-        products = json.load(file)
-
-    update_stock(products)

@@ -29,7 +29,7 @@ def order_review(order, products):
         if choice == "yes":
             decided = True
             password = input("Insert employee password to apply discounts: ")
-            if password == "offers":
+            if password == "employee":
                 print("\nThe employee discount is 20%\n")
                 discount = 0.80
                 total = 0
@@ -56,7 +56,7 @@ def order_review(order, products):
                 print(f"Wrong password. Your total remains €{total}. Thank you for shopping with us!")
         elif choice == "no":
             decided = True
-            print(f"Your total remains €{total}. Thank you for shopping with us!")
+            print(f"\nYour total remains €{total}. Thank you for shopping with us!")
         else:
             print("Incorrect input.")
 
