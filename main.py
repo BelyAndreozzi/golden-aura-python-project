@@ -2,7 +2,10 @@ import json
 from order_review_fc import order_review
 from order_products_fc import order_products
 from display_product_fc import view_products
+from menu_employees import employee_menu
+from checkout_fc import checkout
 from bluesky_member import bluesky_member
+
 
 filename = 'items.json'
 members_file = "bluesky.json"
@@ -24,11 +27,13 @@ def load_products(filename):
 def show_menu():
     print("\n -- Menu --")
     print("1. View products")
-    # print("2. View product details") Moved it to display products
-    print("3. Add product to order")
-    print("4. Review order")
-    print("5. Apply staff discount")
-    print("6. Exit")
+    print("2. Add product to order")
+    print("3. Review order")
+    print("4. Checkout")
+    print("5. Exit")
+    print("6. Employee menu")
+    print("7. Sign up to blue sky")
+    
 
 
 def main():
@@ -40,7 +45,7 @@ def main():
     while True:
         show_menu()
 
-        print("\nType '6' or 'exit' if you want to leave us")
+        print("\nType '4' or 'exit' if you want to leave us")
         choice = input("Or type a number to check out our options: ").strip()
 
         if choice == "1":
@@ -50,10 +55,13 @@ def main():
             order = order_products(products, order)
 
         elif choice == "3":
-            order_review(order, products)
+            if not order:
+                print("\nAdd some products before reviewing!")
+            else:
+                order_review(order, products)
 
-        elif choice == "4":
-            print("apply discount wip")
+        elif choice == "3":
+            checkout()
 
         elif choice == "5" or choice.lower() == "exit":
             print("\nThanks for visiting. Goodbye!")
