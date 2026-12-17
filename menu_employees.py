@@ -1,3 +1,6 @@
+from add_product_fc import add_product
+
+
 def show_employee_menu():
     print("\n -- Menu --")
     print("1. Add new product")
@@ -5,7 +8,7 @@ def show_employee_menu():
     print("3. Main menu")
 
 
-def employee_menu(products):
+def employee_menu(products, filename):
     print("=" *66)
     print("\n\nWelcome to the employee menu")
 
@@ -16,7 +19,7 @@ def employee_menu(products):
         choice = input("Or type a number to pick one of our options: ").strip()
 
         if choice == "1":
-            print("Add a product function")
+            add_product(products, filename)
 
         elif choice == "2":
             print("Edit a product function")
