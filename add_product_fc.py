@@ -13,10 +13,12 @@ def add_product(products, filename):
     price_text = input("Price: ")
     description = input("Description: ")
 
+    # Checing if all the fields are fill
     if name == "" or material == "" or product_type == "" or price_text == "" or description == "":
         print("All files are required.")
         return
 
+    # Making sure user put number and not string
     try:
         price = float(price_text)
     except ValueError:

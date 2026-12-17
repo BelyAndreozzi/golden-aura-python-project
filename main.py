@@ -4,8 +4,11 @@ from order_products_fc import order_products
 from display_product_fc import view_products
 from menu_employees import employee_menu
 from checkout_fc import checkout
+from bluesky_member import bluesky_member
+
 
 filename = 'items.json'
+members_file = "bluesky.json"
 
 def load_products(filename):
     """Load the product list from a JSON file."""
@@ -21,7 +24,14 @@ def load_products(filename):
 
     return []
 
-def show_main_menu():
+def load_members(filename):
+        try:
+            with open (filename, "r") as f:
+                return json.load(f)
+        except (FileNotFoundError, json.JSONDecodeError):
+            return[]
+
+def show_menu():
     print("\n -- Menu --")
     print("1. View products")
     print("2. Add product to order")
@@ -33,12 +43,15 @@ def show_main_menu():
     
 
 
-def main_menu():
+def main():
     products = load_products(filename)
+    members = load_members(members_file)
+        
+    #dummy list
     order = []
 
     while True:
-        show_main_menu()
+        show_menu()
 
         print("\nType '4' or 'exit' if you want to leave us")
         choice = input("Or type a number to check out our options: ").strip()
@@ -55,25 +68,20 @@ def main_menu():
             else:
                 order_review(order, products)
 
-        elif choice == "3":
+        elif choice == "4":
             checkout()
 
         elif choice == "5" or choice.lower() == "exit":
             print("\nThanks for visiting. Goodbye!")
             break
 
-        elif choice.lower() == "employee menu" or choice == "6":
-            password = input("Insert top secret password: ")
-            if password == "employee":
-                employee_menu(products, filename)
-            else:
-                print("Thats not the correct password")
-                    
+        elif choice == "7":
+            bluesky_member(members, members_file)
+
         else:
             print("\nInvalid option, please enter a number from 1 to 5.")
 
 
-
 print("\n==================== Golden Aura CLI ====================")
 print("\nWelcome to Golden Aura!")
-main_menu()
+main()
