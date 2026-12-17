@@ -2,9 +2,10 @@ import json
 from order_review_fc import order_review
 from order_products_fc import order_products
 from display_product_fc import view_products
-from menu_employees import employee_menu
+from bluesky_member import bluesky_member
 
 filename = 'items.json'
+members_file = "bluesky.json"
 
 def load_products(filename):
     """Load the product list from a JSON file."""
@@ -20,22 +21,24 @@ def load_products(filename):
 
     return []
 
-def show_main_menu():
+def show_menu():
     print("\n -- Menu --")
     print("1. View products")
-    print("2. Add product to order")
-    print("3. Review order")
-    print("4. Apply staff discount")
-    print("5. Exit")
-    print("6. Employee menu")
+    # print("2. View product details") Moved it to display products
+    print("3. Add product to order")
+    print("4. Review order")
+    print("5. Apply staff discount")
+    print("6. Exit")
 
 
-def main_menu():
+def main():
     products = load_products(filename)
+    members = load_members(members_file)
+    #dummy list
     order = []
 
     while True:
-        show_main_menu()
+        show_menu()
 
         print("\nType '6' or 'exit' if you want to leave us")
         choice = input("Or type a number to check out our options: ").strip()
@@ -56,18 +59,10 @@ def main_menu():
             print("\nThanks for visiting. Goodbye!")
             break
 
-        elif choice.lower() == "employee menu" or choice == "6":
-            password = input("Insert top secret password: ")
-            if password == "employee":
-                employee_menu(products, filename)
-            else:
-                print("Thats not the correct password")
-                    
         else:
             print("\nInvalid option, please enter a number from 1 to 5.")
 
 
-
 print("\n==================== Golden Aura CLI ====================")
 print("\nWelcome to Golden Aura!")
-main_menu()
+main()
