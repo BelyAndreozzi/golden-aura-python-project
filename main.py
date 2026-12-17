@@ -25,9 +25,8 @@ def show_main_menu():
     print("1. View products")
     print("2. Add product to order")
     print("3. Review order")
-    print("4. Apply staff discount")
-    print("5. Exit")
-    print("6. Employee menu")
+    print("4. Exit")
+    print("5. Employee menu")
 
 
 def main_menu():
@@ -37,7 +36,7 @@ def main_menu():
     while True:
         show_main_menu()
 
-        print("\nType '6' or 'exit' if you want to leave us")
+        print("\nType '4' or 'exit' if you want to leave us")
         choice = input("Or type a number to check out our options: ").strip()
 
         if choice == "1":
@@ -49,14 +48,11 @@ def main_menu():
         elif choice == "3":
             order_review(order, products)
 
-        elif choice == "4":
-            print("apply discount wip")
-
-        elif choice == "5" or choice.lower() == "exit":
+        elif choice == "4" or choice.lower() == "exit":
             print("\nThanks for visiting. Goodbye!")
             break
 
-        elif choice.lower() == "employee menu" or choice == "6":
+        elif choice.lower() == "employee menu" or choice == "5":
             password = input("Insert top secret password: ")
             if password == "employee":
                 employee_menu(products)
