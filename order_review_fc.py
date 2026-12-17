@@ -16,7 +16,7 @@ def order_review(order, products):
                 line_total = price * quantity
                 total = total + line_total
 
-                print(f"{product['name']:<28} x{quantity} {"€":>9}{price} {"€":>11}{line_total}")
+                print(f"{product['name']:<28} x{quantity} {'€':>9}{price} {'€':>11}{line_total}")
                 print("-" * 66)
 
     print(f"{'TOTAL':<54} ${total:>10} \n")
