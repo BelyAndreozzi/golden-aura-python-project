@@ -1,72 +1,75 @@
 [
-  {
-    "name": "Celestial Moon Pendant",
-    "material": "Silver",
-    "type": "Necklace",
-    "price": 85.00,
-    "description": "A delicate sterling silver crescent moon charm suspended on an 18-inch cable chain."
-  },
-  {
-    "name": "Aurelia Signet Band",
-    "material": "Gold",
-    "type": "Ring",
-    "price": 240.00,
-    "description": "Heavyweight 14k solid yellow gold signet ring with a flat, engravable oval face."
-  },
-  {
-    "name": "Serpent Coil Wrap",
-    "material": "Silver",
-    "type": "Ring",
-    "price": 65.00,
-    "description": "Oxidized 925 sterling silver ring sculpted into a textured snake wrapping twice around the finger."
-  },
-  {
-    "name": "Solstice Herringbone Chain",
-    "material": "Gold",
-    "type": "Necklace",
-    "price": 195.00,
-    "description": "Flexible 18k gold-vermeil flat snake chain that sits smoothly against the collarbone."
-  },
-  {
-    "name": "Emerald Cut Solitaire",
-    "material": "Gold",
-    "type": "Ring",
-    "price": 410.00,
-    "description": "14k rose gold band featuring a bezel-set rectangular green tourmaline centerpiece."
-  },
-  {
-    "name": "Nordic Hammered Cuff Ring",
-    "material": "Silver",
-    "type": "Ring",
-    "price": 55.00,
-    "description": "Open-back band crafted from hand-hammered recycled silver with a matte brushed finish."
-  },
-  {
-    "name": "Baroque Pearl Drop",
-    "material": "Gold",
-    "type": "Necklace",
-    "price": 150.00,
-    "description": "Single freshwater baroque pearl hanging from a fine 14k gold-filled box chain."
-  },
-  {
-    "name": "Industrial Curb Link",
-    "material": "Silver",
-    "type": "Necklace",
-    "price": 130.00,
-    "description": "Chunky 6mm diamond-cut sterling silver curb chain finished with a heavy lobster clasp."
-  },
-  {
-    "name": "Starburst Eternity Band",
-    "material": "Gold",
-    "type": "Ring",
-    "price": 280.00,
-    "description": "Slim 14k white gold stacking ring set with flush-mounted cubic zirconia stars all around."
-  },
-  {
-    "name": "Botanical Fern Locket",
-    "material": "Silver",
-    "type": "Necklace",
-    "price": 110.00,
-    "description": "Oval sterling silver locket engraved with wild fern leaves, holding space for two tiny photos."
-  }
+    {
+        "name": "Celestial Moon Pendant",
+        "material": "Silver",
+        "type": "Necklace",
+        "price": 85.0,
+        "description": "A delicate sterling silver crescent moon charm suspended on an 18-inch cable chain."
+    },
+    {
+        "name": "Aurelia Signet Band",
+        "material": "Gold",
+        "type": "Ring",
+        "price": 240.0,
+        "description": "Heavyweight 14k solid yellow gold signet ring with a flat, engravable oval face.",
+        "stock": 18
+    },
+    {
+        "name": "Serpent Coil Wrap",
+        "material": "Silver",
+        "type": "Ring",
+        "price": 65.0,
+        "description": "Oxidized 925 sterling silver ring sculpted into a textured snake wrapping twice around the finger."
+    },
+    {
+        "name": "Solstice Herringbone Chain",
+        "material": "Gold",
+        "type": "Necklace",
+        "price": 195.0,
+        "description": "Flexible 18k gold-vermeil flat snake chain that sits smoothly against the collarbone."
+    },
+    {
+        "name": "Emerald Cut Solitaire",
+        "material": "Gold",
+        "type": "Ring",
+        "price": 410.0,
+        "description": "14k rose gold band featuring a bezel-set rectangular green tourmaline centerpiece."
+    },
+    {
+        "name": "Nordic Hammered Cuff Ring",
+        "material": "Silver",
+        "type": "Ring",
+        "price": 55.0,
+        "description": "Open-back band crafted from hand-hammered recycled silver with a matte brushed finish."
+    },
+    {
+        "name": "Baroque Pearl Drop",
+        "material": "Gold",
+        "type": "Necklace",
+        "price": 150.0,
+        "description": "Single freshwater baroque pearl hanging from a fine 14k gold-filled box chain."
+    },
+    {
+        "name": "Industrial Curb Link",
+        "material": "Silver",
+        "type": "Necklace",
+        "price": 130.0,
+        "description": "Chunky 6mm diamond-cut sterling silver curb chain finished with a heavy lobster clasp."
+    },
+    {
+        "name": "Starburst Eternity Band",
+        "material": "Gold",
+        "type": "Ring",
+        "price": 280.0,
+        "description": "Slim 14k white gold stacking ring set with flush-mounted cubic zirconia stars all around.",
+        "stock": 100
+    },
+    {
+        "name": "Botanical Fern Locket",
+        "material": "Silver",
+        "type": "Necklace",
+        "price": 110.0,
+        "description": "Oval sterling silver locket engraved with wild fern leaves, holding space for two tiny photos.",
+        "stock": 100
+    }
 ]

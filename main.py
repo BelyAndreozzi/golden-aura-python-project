@@ -55,7 +55,7 @@ def main_menu():
         elif choice.lower() == "employee menu" or choice == "5":
             password = input("Insert top secret password: ")
             if password == "employee":
-                employee_menu(products)
+                employee_menu(products, filename)
             else:
                 print("Thats not the correct password")
                     
