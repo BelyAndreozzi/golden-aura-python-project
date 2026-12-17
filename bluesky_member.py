@@ -12,7 +12,7 @@ def bluesky_member(members, filename):
     address = input("Address")
 
     if name == "" or password == "" or address == "":
-        print("Name and passwrod are required")
+        print("Name and password are required")
         return
 
     for member in members:

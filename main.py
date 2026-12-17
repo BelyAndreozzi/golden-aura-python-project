@@ -74,7 +74,13 @@ def main():
         elif choice == "5" or choice.lower() == "exit":
             print("\nThanks for visiting. Goodbye!")
             break
-
+        elif choice.lower() == "employee menu" or choice == "6":
+            password = input("Insert top secret password: ")
+            if password == "employee":
+                employee_menu(products, filename)
+                
+            else:
+                print("Thats not the correct password")
         elif choice == "7":
             bluesky_member(members, members_file)
 

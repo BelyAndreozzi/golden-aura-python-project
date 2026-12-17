@@ -1,6 +1,6 @@
 from add_product_fc import add_product
 from update_stock_fc import update_stock
-from view_bluesky_records_fc import view_bluesky_records
+from view_bluesky_records_fc import show_bluesky_members
 
 
 def show_employee_menu():
