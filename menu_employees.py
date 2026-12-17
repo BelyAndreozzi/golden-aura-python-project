@@ -1,0 +1,30 @@
+def show_employee_menu():
+    print("\n -- Menu --")
+    print("1. Add new product")
+    print("2. Edit a product")
+    print("3. Main menu")
+
+
+def employee_menu(products):
+    print("=" *66)
+    print("\n\nWelcome to the employee menu")
+
+    while True:
+        show_employee_menu()
+
+        print("\nType '3' or 'exit' to finish your process")
+        choice = input("Or type a number to pick one of our options: ").strip()
+
+        if choice == "1":
+            print("Add a product function")
+
+        elif choice == "2":
+            print("Edit a product function")
+
+
+        elif choice == "3" or choice.lower() == "main menu":
+            print("Going back to main menu.")
+            break
+                    
+        else:
+            print("\nInvalid option, please enter a number from 1 to 5.")
