@@ -5,12 +5,13 @@ def save_members(members, filename):
         json.dump(members, json_file, indent=2)
 
 def bluesky_member(members, filename):
-    print("\n -----Willcome to Blue Sky, Please signup-----")
+    print("\n -----Wilcome to Blue Sky, Please signup-----")
 
     name = input("Name: ")
     password = input("Password: ")
+    address = input("Address")
 
-    if name == "" or password == "":
+    if name == "" or password == "" or address == "":
         print("Name and passwrod are required")
         return
 
@@ -21,7 +22,9 @@ def bluesky_member(members, filename):
 
     members.append({
         "name" : name,
-        "password" : password
+        "password" : password,
+        "completed_purchases": 0
+
     })
     save_members(members, filename)
     print(f"\n------ {name} signed up sueccssfully ------")
